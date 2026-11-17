@@ -578,6 +578,8 @@ def resolve_frame_host(host):
     if host != "frame":
         return host
     import socket
+import utils.transport
+import utils.session
     for candidate in ("frame", "frame.lan"):
         try:
             socket.gethostbyname(candidate)
