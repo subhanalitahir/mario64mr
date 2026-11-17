@@ -6,3 +6,5 @@ Mario64MRData-work/
 *.apk
 __pycache__/
 .DS_Store
+config.bat
+node_modules
